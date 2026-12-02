@@ -36,6 +36,13 @@
       "when": 1792861882461,
       "tag": "0004_gps_trip_logger",
       "breakpoints": true
+    },
+    {
+      "idx": 5,
+      "version": "7",
+      "when": 1796225996962,
+      "tag": "0005_tighten_permissive_policies",
+      "breakpoints": true
     }
   ]
 }
